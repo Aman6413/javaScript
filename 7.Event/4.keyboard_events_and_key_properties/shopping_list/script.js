@@ -1,12 +1,12 @@
 const itemInput = document.querySelector('#item-form');
 
-// function onKeyPress(e){
-//     console.log('keypress');
-// }
+function onKeyPress(e){
+    console.log('keypress');
+}
 
-// function onKeyUp(e){
-//     console.log('keyup');
-// }
+function onKeyUp(e){
+    console.log('keyup');
+}
 
 function onKeyDown(e){
     console.log('keydown');
@@ -46,4 +46,4 @@ function onKeyDown(e){
 
 // itemInput.addEventListener('keypress', onKeyPress);
 // itemInput.addEventListener('keyup', onKeyUp); // releases a key
-itemInput.addEventListener('keydown', onKeyDown); // presses a key
+// itemInput.addEventListener('keydown', onKeyDown); // presses a key

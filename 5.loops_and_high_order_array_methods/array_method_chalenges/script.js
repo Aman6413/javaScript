@@ -63,7 +63,5 @@ const youngPeople = people.filter(person=>
          sum+=num;
      }
   }       
- );
+ );// we can use filter and reduce also.
  console.log(sum);
-
-    

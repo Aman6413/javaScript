@@ -1,0 +1,29 @@
+function getData(item, cb){
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET', item);
+
+    xhr.onreadystatechange = function(){
+        if(this.readyState === 4 && this.status === 200){
+            cb(JSON.parse(this.responseText));
+        }
+    }
+
+    setTimeout(() => {
+        xhr.send();
+    }, Math.floor(Math.random() * 3000 + 1000));
+}
+
+// getData('./movies.json');
+// getData('./actors.json');
+// getData('./directors.json');
+// Order is not fixed
+
+getData('./movies.json', data =>{
+    console.log(data);
+    getData('./actors.json', data =>{
+        console.log(data);
+        getData('./directors.json', data =>{
+            console.log(data);
+        })
+    })
+});

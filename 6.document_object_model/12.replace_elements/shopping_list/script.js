@@ -26,31 +26,31 @@
 function replaceAllItems() {
     const lis = document.querySelectorAll('li');
 
-    // lis.forEach((item, index) => {
-    //     // item.outerHTML = '<li>replaceAll</li>';
+    lis.forEach((item, index) => {
+        item.outerHTML = '<li>replaceAll</li>';
 
-    //     if(index === 0){
-    //         item.innerHTML = 'replaceFirstItem';
-    //     }else{
-    //         item.innerHTML = 'replaceAllItem';
-    //     }
-    // })
+//     //     if(index === 0){
+//     //         item.innerHTML = 'replaceFirstItem';
+//     //     }else{
+//     //         item.innerHTML = 'replaceAllItem';
+//     //     }
+    })
 
-    lis.forEach((item, index) => 
-    item.outerHTML = index === 1 ? '<li>replaceSecondItem</li>'
-    : '<li>replaceAll</li>')
+//     lis.forEach((item, index) => 
+//     item.outerHTML = index === 1 ? '<li>replaceSecondItem</li>'
+//     : '<li>replaceAll</li>')
 }
 replaceAllItems();
 
 
-function replaceChildElement() {
-    const header = document.querySelector('header');
+// function replaceChildElement() {
+//     const header = document.querySelector('header');
 
-    const h1 = document.querySelector('header h1');
+//     const h1 = document.querySelector('header h1');
 
-    const h2 = document.createElement('h2');
-    h2.textContent = 'Shopping Items';
+//     const h2 = document.createElement('h2');
+//     h2.textContent = 'Shopping Items';
 
-    header.replaceChild(h2, h1);
-}
-replaceChildElement();
+//     header.replaceChild(h2, h1);
+// }
+// replaceChildElement();

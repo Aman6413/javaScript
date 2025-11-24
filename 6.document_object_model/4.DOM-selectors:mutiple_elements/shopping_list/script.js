@@ -1,9 +1,9 @@
-// querySelectorAll()
+// // querySelectorAll()
 
-const listItems = document.querySelectorAll('li');
-console.log(listItems[1].innerText); // Nodelist can access high order array methods while html collection can't
+// const listItems = document.querySelectorAll('li');
+// console.log(listItems[1].innerText); // Nodelist can access high order array methods while html collection can't
 
-// style.color is applied one element not on NodeList
+// // style.color is applied on element not on NodeList
 
 // listItems[1].style.color = 'red';
 
@@ -22,20 +22,20 @@ console.log(listItems[1].innerText); // Nodelist can access high order array met
 //     } // use template literals to add button also
 // });
 
-const listItems2 = document.getElementsByClassName('items');
-console.log(listItems2);
+// const listItems2 = document.getElementsByClassName('items');
+// console.log(listItems2);
 
-// as it is a html collection therefore we can't use 
-//high order array methods directly , therefore we have
-// to convert it into array by using .from
+// // as it is a html collection therefore we can't use 
+// //high order array methods directly , therefore we have
+// // to convert it into array by using .from
 
-const listItemsArray = Array.from(listItems2);
+// const listItemsArray = Array.from(listItems2);
 
-listItemsArray.forEach(item => 
-    console.log(item.innerText)    
-);
+// listItemsArray.forEach(item => 
+//     console.log(item.innerText)    
+// );
 
-const listItems3 = document.getElementsByTagName('li');
-console.log(listItems3);
+// const listItems3 = document.getElementsByTagName('li');
+// console.log(listItems3);
 
-// it is also a html collection 
+// // it is also a html collection 

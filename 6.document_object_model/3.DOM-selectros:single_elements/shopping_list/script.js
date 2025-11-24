@@ -7,9 +7,9 @@
 
 // set attribute
 
-document.getElementById('app-title').id = 'hi-title';
-document.getElementById('hi-title').title = 'shopping';
-document.getElementById('hi-title').setAttribute('hello', 'hi');
+// document.getElementById('app-title').id = 'hi-title';
+// document.getElementById('hi-title').title = 'shopping';
+// document.getElementById('hi-title').setAttribute('hello', 'hi');
 
 // get/change content
 

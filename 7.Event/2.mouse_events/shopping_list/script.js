@@ -12,18 +12,18 @@ const onDragStart = () => console.log('drag start event');
 const onDrag = () => console.log('drag event');
 const onDragEnd = () => console.log('drag end event');
 
-// Event Listener
-logo.addEventListener('click', onClick);
-logo.addEventListener('dblclick', onDoubleClick);
-logo.addEventListener('contextmenu', onRightClick);
-logo.addEventListener('mousedown', onMouseDown); 
-// left-click hold
-logo.addEventListener('mouseup', onMouseUp);
-// left-click hold release
-logo.addEventListener('wheel', onMouseWheel);
-// on rotating the wheel button on mouse
-logo.addEventListener('mouseover', onMouseOver);
-logo.addEventListener('mouseout', onMouseOut);
-logo.addEventListener('dragstart', onDragStart);
-logo.addEventListener('drag', onDrag);
-logo.addEventListener('dragend', onDragEnd);
+// // Event Listener
+// logo.addEventListener('click', onClick);
+// logo.addEventListener('dblclick', onDoubleClick);
+// logo.addEventListener('contextmenu', onRightClick);
+// logo.addEventListener('mousedown', onMouseDown); 
+// // left-click hold
+// logo.addEventListener('mouseup', onMouseUp);
+// // left-click hold release
+// logo.addEventListener('wheel', onMouseWheel);
+// // on rotating the wheel button on mouse
+// logo.addEventListener('mouseover', onMouseOver);
+// logo.addEventListener('mouseout', onMouseOut);
+// logo.addEventListener('dragstart', onDragStart);
+// logo.addEventListener('drag', onDrag);
+// logo.addEventListener('dragend', onDragEnd);

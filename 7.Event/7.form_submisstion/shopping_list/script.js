@@ -9,7 +9,7 @@ function onSubmit(e){
     if(itemInput  === '' || priorityInput === '0'){
         alert('fill the boxes');
         return;
-    }    
+    }     
 
     console.log(itemInput, priorityInput);
 }
@@ -28,4 +28,4 @@ function onSubmit2(e){
 }
 
 form.addEventListener('submit', onSubmit);
-form.addEventListener('submit', onSubmit2);
+// form.addEventListener('submit', onSubmit2);

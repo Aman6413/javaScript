@@ -1,8 +1,8 @@
 const clearBtn = document.querySelector('#clear');
 
-// function onClear(){
-//     alert('clear item');
-// }
+function onClear(){
+    alert('clear item');
+}
 
 // using event listener
 
@@ -26,14 +26,14 @@ const clearBtn = document.querySelector('#clear');
 // after 5s automatically button will be clicked
 
 
-// function clearAllItems(){
-//     const lis = document.querySelectorAll('li');
+function clearAllItems(){
+    const lis = document.querySelectorAll('li');
 
-//     lis.forEach(item => 
-//         item.remove()   
-//     );
-// }
-// clearBtn.addEventListener('click', clearAllItems);
+    lis.forEach(item => 
+        item.remove()   
+    );
+}
+clearBtn.addEventListener('click', clearAllItems);
 
 
 // clearBtn.onclick = () =>{

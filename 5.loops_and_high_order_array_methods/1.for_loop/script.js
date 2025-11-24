@@ -6,7 +6,7 @@
  // continue to run as long as it is met or until the condition is false
  // incrementExpression - usually increment the variable
  // statement - code that will be executed each time the 
- // loop id run. To execute a 'block' of code, use the '{}' syntax.
+ // loop is run. To execute a 'block' of code, use the '{}' syntax.
 
 
 //  for(let i = 0; i <= 10; i++){

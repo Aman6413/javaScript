@@ -2,26 +2,26 @@ const logo = document.querySelector('img');
 
 function onClick(e){
 
-    // console.log(e);
+    console.log(e);
 
-    // console.log(e.target);
-    // console.log(e.currentTarget);
+    console.log(e.target);
+    console.log(e.currentTarget);
    
-    // console.log(e.type);
+    console.log(e.type);
 
-    // console.log(e.timeStamp);
+    console.log(e.timeStamp);
 
-    // console.log(e.clientX);
-    // console.log(e.clientY);
+    console.log(e.clientX);
+    console.log(e.clientY);
 
-    // console.log(e.offsetX);
-    // console.log(e.offsetY);
+    console.log(e.offsetX);
+    console.log(e.offsetY);
 
-    // console.log(e.pageX);
-    // console.log(e.pageY);
+    console.log(e.pageX);
+    console.log(e.pageY);
 
-    // console.log(e.screenX);
-    // console.log(e.screenY);
+    console.log(e.screenX);
+    console.log(e.screenY);
 
 }
 
@@ -29,16 +29,16 @@ function onDrag(e){
     document.querySelector('h1').textContent = `X${e.clientX} Y${e.clientY}`;
 }
 
-logo.addEventListener('click', onClick);
-logo.addEventListener('drag', onDrag);
+// logo.addEventListener('click', onClick);
+// logo.addEventListener('drag', onDrag);
 
-document.querySelector('a').addEventListener('click', 
-function (e){
-    e.preventDefault();
+// document.querySelector('a').addEventListener('click', 
+// function (e){
+//     e.preventDefault();
 
-    console.log('link was clicked');
-} 
-)
+//     console.log('link was clicked');
+// } 
+// )
 
 // difference between target and currentTarget
 // document.body.onclick = (e) => {
@@ -63,4 +63,3 @@ function (e){
 - `screenX` - The x position of the mouse click relative to the screen.
 - `screenY` - The y position of the mouse click relative to the screen.
 */
-

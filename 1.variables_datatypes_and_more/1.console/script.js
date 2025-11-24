@@ -15,5 +15,5 @@ console.log(12,"Aman");
 console.table({Name: "aman", address: "137/14ashoknagarganaur"});
 console.groupEnd();
 
-const styles = "background-color: yellow; color: white";
+const styles = "background-color: green; color: white";
 console.log("%chello world", styles);

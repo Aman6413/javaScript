@@ -10,9 +10,9 @@ function run(){
     // text.className = 'card dark';
 
     // classList
-    // console.log(itemList.classList); // DOMTokenList[]
+    console.log(itemList.classList); // DOMTokenList[]
 
-    itemList.classList.forEach(c => console.log(c));
+    // itemList.classList.forEach(c => console.log(c));
 
     // text.classList.add('dark');
     // text.classList.remove('card');
